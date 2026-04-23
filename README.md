@@ -146,7 +146,7 @@ vaani/
 ### 1. Clone the Repository
 
 ```
-git clone <repo-url>
+git clone https://github.com/sarveshghodke-7/gdsc-eternalx.git
 cd vaani
 ```
 
