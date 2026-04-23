@@ -1,0 +1,78 @@
+# =========================
+# GENERAL
+# =========================
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# =========================
+# ENV FILES (CRITICAL)
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# FLUTTER / DART
+# =========================
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Generated files
+**/generated_plugin_registrant.dart
+
+# Android
+frontend/android/.gradle/
+frontend/android/local.properties
+frontend/android/app/build/
+
+# iOS
+frontend/ios/Pods/
+frontend/ios/.symlinks/
+frontend/ios/Flutter/Flutter.framework
+frontend/ios/Flutter/Flutter.podspec
+
+# =========================
+# NODE (Firebase Functions)
+# =========================
+backend/functions/node_modules/
+backend/functions/lib/
+
+# =========================
+# TYPESCRIPT BUILD
+# =========================
+*.tsbuildinfo
+
+# =========================
+# FIREBASE
+# =========================
+.firebase/
+firebase-debug.log
+
+# =========================
+# AI / PYTHON
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env/
+
+# =========================
+# IDE FILES
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# OS / SYSTEM FILES
+# =========================
+*.lock
